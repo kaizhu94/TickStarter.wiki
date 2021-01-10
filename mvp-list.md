@@ -18,10 +18,10 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * Under explore, all projects should list by categories and sections
 * All users can view all the published projects.
 
-### **5. Search (01/26/2021, 1 day)**
+### **5. Search (01/26/2021, 2 day)**
 * Users can use the search bar to search projects by project name or projects by category.
 
-### **6. User Profile (01/27/2021, 2 day)**
+### **6. User Profile (01/28/2021, 1 day)**
 * Users have a list of their own projects.
 * Users have a list of projects they backed up with.
 
