@@ -24,6 +24,10 @@
 | `pledged_amount` | integer   | not null                       |
 | `end_date`       | date      | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
-| `catagory_id`    | integer   | not null, indexed, foreign key |
+| `category_id`    | integer   | not null, indexed, foreign key |
 | `create_at`      | datetime  | not null                       |
-| `update_at`      | datetime  | not null                       |
+| `update_at`      | datetime  | not null 
+* index on `founder_id`
+* index on `catagory_id` 
+* `founder_id` references `users`
+* `catagory_id` references `categories`
