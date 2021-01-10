@@ -31,3 +31,10 @@
 * index on `catagory_id` 
 * `founder_id` references `users`
 * `catagory_id` references `categories`
+
+## **`categories`**
+| column name     | date type | details                   |
+|-----------------|-----------|---------------------------|
+| `id`            | integer   | not null, primary key     |
+| `category_name` | string    | not null, indexed, unique |
+* index on `category_name, unique: true`
