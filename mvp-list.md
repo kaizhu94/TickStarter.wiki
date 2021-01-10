@@ -26,3 +26,5 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * Users have a list of projects they backed up with.
 
 ### **7. Production README (01/29/2021, 0.5 day)**
+
+### **Bonos 1: Display**
