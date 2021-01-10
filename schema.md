@@ -10,3 +10,4 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `create_at`       | datetime  | not null                  |
 | `update_at`       | datetime  | not null                  |
+* index on `username, unique: true`
