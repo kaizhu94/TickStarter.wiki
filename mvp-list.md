@@ -1,2 +1,2 @@
 # MVP List
-Tickstarter, a Kickstarter clone, is a platform application that allows a user to display his or her project idea and raises money from other users to fund that project.
+Tickstarter, a Kickstarter clone, is a platform application that allows individuals to crowdsource funding from other users for ideas.
