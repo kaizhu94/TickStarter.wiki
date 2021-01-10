@@ -5,6 +5,7 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 
 ### **2. New account creation, login, and logout (01/20/2021, 2 day)**
 * Users can sign up, sign in, log out
+* Provide guests/demo login to the user to try this site.
 * Users can't use certain features without logging in (start a project && back the project)
 
 ### **3. Projects (01/22/2021, 3 day)**
@@ -30,4 +31,4 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 ### **Bonus 1: Dark Mode**
 * Users can switch the site to dark mode.
 ### **Bonus 2: Scroller**
-* Display random project at the bottom of the page within a scoller.
+* Display random project at the bottom of the page within a scroller.
