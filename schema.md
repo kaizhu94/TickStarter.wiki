@@ -1,1 +1,1 @@
-# Schema of TickStater
+# Postgres Database Schema
