@@ -27,4 +27,5 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 
 ### **7. Production README (01/29/2021, 0.5 day)**
 
-### **Bonos 1: Display**
+### **Bonus 1: Dark Mode**
+* Users can switch site to dark mode.
