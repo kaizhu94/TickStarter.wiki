@@ -36,7 +36,7 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
-| `category_name` | string    | not null              |
+| `category_name` | string    | not null, unique      |
 | `create_at`     | date      | not null              |
 | `update_at`     | date      | not null              |
 * index on `category_name, unique: true`
@@ -54,3 +54,25 @@
 * index on `project_id`
 * `backer_id` references `users`
 * `project_id` references `projects`
+
+## **`updates`**
+| column name  | date type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `update`     | text      | not null                       |
+| `project_id` | integer   | not null, indexed, foreign key |
+* index on `project_id`
+* `project_id` references `projects`
+
+## **`comments`**
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `comment`      | string    | not null                       |
+| `project_id`   | integer   | not null, indexed, foreign key |
+| `commenter_id` | integer   | not null, indexed, foreign key |
+| `create_at`    | datetime  | not null                       |
+| `update_at`    | datetime  | not null                       |
+* index on `project_id`
+* `project_id` references `projects`
+* `commenter_id` references `users`
