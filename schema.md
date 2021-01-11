@@ -50,11 +50,26 @@
 | `backer_id`      | integer   | not null, indexed, foreign key |
 | `project_id`     | integer   | not null, indexed, foreign key |
 | `backing_amount` | integer   | not null                       |
+| `reward_id`      | integer   | not null                       |
 | `create_at`      | date      | not null                       |
 | `update_at`      | date      | not null                       |
 * index on `backer_id`
 * index on `project_id`
 * `backer_id` references `users`
+* `project_id` references `projects`
+* `reward_id` references `rewards`
+
+## **`rewards`**
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `project_id` | integer   | not null, indexed, foreign key |
+| `reward`     | text      | not null                       |
+| `min_amount` | integer   | not null                       |
+| `max_amount` | integer   | not null                       |
+| `create_at`  | integer   | not null                       |
+| `update_at`  | integer   | not null                       |
+* index on `reward_id`
 * `project_id` references `projects`
 
 ## **`updates`**
