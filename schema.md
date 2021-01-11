@@ -36,12 +36,12 @@
 * `catagory_id` references `categories`
 
 ## **`categories`**
-| column name     | data type | details               |
-|-----------------|-----------|-----------------------|
-| `id`            | integer   | not null, primary key |
-| `category_name` | string    | not null, unique      |
-| `create_at`     | date      | not null              |
-| `update_at`     | date      | not null              |
+| column name     | data type | details                 |
+|-----------------|-----------|-------------------------|
+| `id`            | integer   | not null, primary key   |
+| `category_name` | string    | not null, index, unique |
+| `create_at`     | date      | not null                |
+| `update_at`     | date      | not null                |
 * index on `category_name, unique: true`
 
 ## **`backings`**
