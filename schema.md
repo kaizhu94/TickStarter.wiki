@@ -29,6 +29,7 @@
 | `catagory_id`    | integer   | not null, indexed, foreign key |
 | `create_at`      | datetime  | not null                       |
 | `update_at`      | datetime  | not null                       |
+* index on `project_name`
 * index on `founder_id`
 * index on `catagory_id` 
 * `founder_id` references `users`
