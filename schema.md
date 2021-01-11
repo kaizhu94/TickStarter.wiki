@@ -61,6 +61,8 @@
 | `id`         | integer   | not null, primary key          |
 | `update`     | text      | not null                       |
 | `project_id` | integer   | not null, indexed, foreign key |
+| `create_at`  | date      | not null                       |
+| `update_at`  | date      | not null                       |
 * index on `project_id`
 * `project_id` references `projects`
 
