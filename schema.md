@@ -33,8 +33,24 @@
 * `catagory_id` references `categories`
 
 ## **`categories`**
-| column name     | date type | details               |
+| column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | `id`            | integer   | not null, primary key |
 | `category_name` | string    | not null              |
+| `create_at`     | date      | not null              |
+| `update_at`     | date      | not null              |
 * index on `category_name, unique: true`
+
+## **`backings`**
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `backer_id`      | integer   | not null, indexed, foreign key |
+| `project_id`     | integer   | not null, indexed, foreign key |
+| `backing_amount` | integer   | not null                       |
+| `create_at`      | date      | not null                       |
+| `update_at`      | date      | not null                       |
+* index on `backer_id`
+* index on `project_id`
+* `backer_id` references `users`
+* `project_id` references `projects`
