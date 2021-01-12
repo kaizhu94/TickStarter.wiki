@@ -51,7 +51,6 @@
 | `project_id` | integer   | not null, indexed, foreign key |
 | `reward`     | text      | not null                       |
 | `min_amount` | integer   | not null                       |
-| `max_amount` | integer   | not null                       |
 | `create_at`  | integer   | not null                       |
 | `update_at`  | integer   | not null                       |
 * index on `project_id`
