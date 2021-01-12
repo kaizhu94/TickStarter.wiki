@@ -69,16 +69,14 @@
             2: {
                 id: 2,
                 backerId: 22,
-                rewardId: 1,
+                rewardId: 2,
                 backing_amount: 50,
-                rewardId: 2;
             },
             11: {
                 id: 11,
                 backerId: 33,
-                rewardId: 2,
+                rewardId: 11,
                 backing_amount: 500,
-                rewardId: 9;
             },
         },
         updates: {
@@ -109,7 +107,7 @@
         },
     },
     ui: {
-        loading: true/false
+        loading: true/false,
       },
     errors: {
         login: ["The email address and password you entered do not match."],
