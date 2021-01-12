@@ -44,20 +44,6 @@
 | `update_at`     | date      | not null                |
 * index on `category_name, unique: true`
 
-## **`backings`**
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`             | integer   | not null, primary key          |
-| `backer_id`      | integer   | not null, indexed, foreign key |
-| `project_id`     | integer   | not null, indexed, foreign key |
-| `backing_amount` | integer   | not null                       |
-| `create_at`      | date      | not null                       |
-| `update_at`      | date      | not null                       |
-* index on `backer_id`
-* index on `project_id`
-* `backer_id` references `users`
-* `project_id` references `projects`
-
 ## **`rewards`**
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -70,6 +56,20 @@
 | `update_at`  | integer   | not null                       |
 * index on `project_id`
 * `project_id` references `projects`
+
+## **`backings`**
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `backer_id`      | integer   | not null, indexed, foreign key |
+| `backing_amount` | integer   | not null                       |
+| `reward_id`      | interger  | not null                       |
+| `create_at`      | date      | not null                       |
+| `update_at`      | date      | not null                       |
+* index on `backer_id`
+* index on `project_id`
+* `backer_id` references `users`
+* `reward_id` references `rewards`
 
 ## **`updates`**
 | column name  | date type | details                        |
