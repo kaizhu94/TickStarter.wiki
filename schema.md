@@ -68,7 +68,7 @@
 | `max_amount` | integer   | not null                       |
 | `create_at`  | integer   | not null                       |
 | `update_at`  | integer   | not null                       |
-* index on `reward_id`
+* index on `project_id`
 * `project_id` references `projects`
 
 ## **`updates`**
