@@ -11,7 +11,7 @@
                 goal: 1000000,
                 pledgedAmount: 0,
                 endDate: 02/10/2021,
-                location: United States,
+                location: "United States",
                 founderId: 5,
                 catogoryId: 2,
             },
@@ -24,7 +24,7 @@
                 goal: 500000,
                 pledgedAmount: 2000,
                 endDate: 03/15/2021,
-                location: Canada,
+                location: "Canada",
                 founderId: 11,
                 catogoryId: 4,
             }
