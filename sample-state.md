@@ -27,8 +27,8 @@
                 location: "Canada",
                 founderId: 11,
                 catogoryId: 4,
-            }
-        }
+            },
+        },
         users: {
             5: {
                 id: 5,
@@ -39,7 +39,7 @@
                 id: 11,
                 username: "banana99",
                 email: "banana99@ff.com",
-            }
+            },
         },
         categories: {
             2: {
@@ -57,13 +57,13 @@
                 projectId: 1,
                 reward: "This reward includes ...",
                 minAmount: 50,
-            }
+            },
             11: {
                 id: 11,
                 projectId: 2,
                 reward: "This reward includes ...",
                 minAmount: 200,
-            }
+            },
         },
         backings: {
             2: {
