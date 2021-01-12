@@ -25,6 +25,7 @@
 | `goal`           | integer   | not null                       |
 | `pledged_amount` | integer   | not null                       |
 | `end_date`       | date      | not null                       |
+| `location`       | string    | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
 | `catagory_id`    | integer   | not null, indexed, foreign key |
 | `create_at`      | datetime  | not null                       |
