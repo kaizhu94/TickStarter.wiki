@@ -35,7 +35,7 @@
 ### **`backings`**
 * `GET /api/backings` - for the Reward Search feature
 * `GET /api/backings/:id`- returns a backing
-* `POST /api/backing/:id` - created a backing
+* `POST /api/backings/:id` - created a backing
 
 ### **`updates`**
 * `GET /api/rewards` - for the Update Search feature
@@ -47,6 +47,6 @@
 * `GET /api/comments` - for the Comment Search feature
 * `GET /api/comments/:id`- returns a comment
 * `POST /api/comments/:id` - created a comment
-* `PATCH /api/comment/:id` - updates a comment
-* `DELETE /api/commnet/:id` - removes a comment
+* `PATCH /api/comments/:id` - updates a comment
+* `DELETE /api/commnets/:id` - removes a comment
 
