@@ -41,8 +41,8 @@
 |-----------------|-----------|-------------------------|
 | `id`            | integer   | not null, primary key   |
 | `category_name` | string    | not null, index, unique |
-| `create_at`     | date      | not null                |
-| `update_at`     | date      | not null                |
+| `create_at`     | datetime      | not null                |
+| `update_at`     | datetime      | not null                |
 * index on `category_name, unique: true`
 
 ## **`subcategories`**
@@ -51,8 +51,8 @@
 | `id`               | integer   | not null, primary key          |
 | `subcategpry_name` | string    | not null, indexed, foreign key |
 | `category_id`      | integer   | not null, indexed, foreign key |
-| `create_at`        | date      | not null                       |
-| `update_at`        | date      | not null                       |
+| `create_at`        | datetime      | not null                       |
+| `update_at`        | datetime      | not null                       |
 * index on `subcategory_name, unique: true`
 * `category_id` references `categories`
 
@@ -73,8 +73,8 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `item_name` | string    | not null, indexed     |
-| `create_at` | date      | not null              |
-| `update_at` | date      | not null              |
+| `create_at` | datetime      | not null              |
+| `update_at` | datetime      | not null              |
 
 ## **`reward_items`**
 | column name | data type | details                        |
@@ -82,8 +82,8 @@
 | `id`        | integer   | not null, primary key          |
 | `reward_id` | integer   | not null, indexed, foreign key |
 | `item_id`   | integer   | not null, indexed, foreign key |
-| `create_at` | date      | not null                       |
-| `update_at` | date      | not null                       |
+| `create_at` | datetime      | not null                       |
+| `update_at` | datetime      | not null                       |
 * index on `reward_id`
 * index on `item_id`
 * `reward_id` references `rewards`
@@ -96,8 +96,8 @@
 | `backer_id`      | integer   | not null, indexed, foreign key |
 | `backing_amount` | float     | not null                       |
 | `reward_id`      | interger  | not null, indexed, foreign key |
-| `create_at`      | date      | not null                       |
-| `update_at`      | date      | not null                       |
+| `create_at`      | datetime      | not null                       |
+| `update_at`      | datetime      | not null                       |
 * index on `backer_id`
 * `backer_id` references `users`
 * `reward_id` references `rewards`
