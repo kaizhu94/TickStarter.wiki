@@ -18,7 +18,7 @@
   * ProjectForm
 * /project/:projectID/back
   * RewardIndex
-    RewardIndexItem
+    * RewardIndexItem
 * /discover/categories/:subcategoryID
   * ProjectIndex
     * ProjectIndexItem
