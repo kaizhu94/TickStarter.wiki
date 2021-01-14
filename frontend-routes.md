@@ -19,6 +19,10 @@
 * /project/:projectID/back
   * RewardIndex
     * RewardIndexItem
+    * BackingForm
+* /discover/categories
+  * CategoryIndex
+    * CategoryIndexItem
 * /discover/categories/:subcategoryID
   * ProjectIndex
     * ProjectIndexItem
