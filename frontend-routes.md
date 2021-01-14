@@ -16,6 +16,9 @@
   * ProjectShow
 * /project/:projectId/edit
   * ProjectForm
+* /project/:projectID/back
+  * RewardIndex
+    RewardIndexItem
 * /discover/categories/:subcategoryID
   * ProjectIndex
     * ProjectIndexItem
