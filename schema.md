@@ -25,7 +25,7 @@
 | `goal`           | integer   | not null                       |
 | `end_date`       | datetime  | not null                       |
 | `location`       | string    | not null                       |
-| `laubch`         | boolean   | not null                       |
+| `launch`         | boolean   | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
 | `catagory_id`    | integer   | not null, indexed, foreign key |
 | `create_at`      | datetime  | not null                       |
