@@ -7,26 +7,25 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * Users can sign up, sign in, log out
 * Provide guests/demo login to the user to try this site.
 
-### **3. Projects (01/22/2021, 3 day)**
+### **3. Projects (01/22/2021, 3 days)**
 * Logged in user can create a new project.
 * Logged in user can update their projects.
-* The project view should display the status of funding, the number of backers, and the timer.
+* The project should display the status of funding, the number of backers, the timer, and some other details about the project.
 * The project will end by the timer set by the founder.
 
 ### **3. Backings(01/25/2021, 1 day)**
 * Logged in user can back other user's projects.
-* Each backing should be combined with a corresponding reward.
+* Each backing should be combined with a corresponding reward to the backer.
 
-### **5. Explore (01/26/2021, 2 day)**
+### **5. Explore and Search (01/26/2021, 2 days)**
 * Under explore, all projects should be organized by categories.
 * Each category has its sub-categories.
+* TO explore, users should pick a sub-category and display all matched projects.
 * All users can view all the published projects.
 * Users can use the search bar to search projects:
-  1. Projects will match if the user input is a valid part of its category name.
-  2. Projects will match if the user input is a valid part of the project creator's name.
-  3. Projects will match if the user input is a valid part of the project location.
-  3. Invalid search should return a not found message.
-
+  1. Search results should be filtered by sub-cetegory, then by location.
+  2. Search results should be sorted by Magic(random), End Date, Most Backer, or Most Found.
+  
 ### **6. User Profile (01/28/2021, 1 day)**
 * Users have a list of their own projects.
 * Users have a list of projects they backed up with.
