@@ -6,7 +6,7 @@
 ## API Endpoints
 
 ### **`users`**
-* `GET /api/users` - for the User Search feature
+* `GET /api/users` - returns all
 * `POST /api/users` - sign up
 * `GET /api/users/:id` - returns user information and projects belong to this user
 
@@ -37,16 +37,5 @@
 * `GET /api/backings/:id`- returns a backing
 * `POST /api/backings/:id` - created a backing
 
-### **`updates`**
-* `GET /api/rewards` - for the Update Search feature
-* `GET /api/rewards/:id`- returns an update
-* `POST /api/rewards/:id` - created an update
-* `PATCH/api/rewards/:id` - updates an update
 
-### **`comments`**
-* `GET /api/comments` - for the Comment Search feature
-* `GET /api/comments/:id`- returns a comment
-* `POST /api/comments/:id` - created a comment
-* `PATCH /api/comments/:id` - updates a comment
-* `DELETE /api/commnets/:id` - removes a comment
 
