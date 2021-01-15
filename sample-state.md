@@ -10,6 +10,7 @@
                 goal: 1000000,
                 endDate: 02/10/2021,
                 location: "United States",
+                launch: true,
                 founderId: 5,
                 catogoryId: 2,
             },
@@ -21,6 +22,7 @@
                 goal: 500000,
                 endDate: 03/15/2021,
                 location: "Canada",
+                launch: false,
                 founderId: 11,
                 catogoryId: 4,
             },
@@ -47,6 +49,18 @@
                 categoryName: "Design & Tech"
             },
         },
+        subcategories: {
+            1: {
+                id: 1,
+                subcategoryName: "Games",
+                categoryID: 2,
+            },
+            3: {
+                id: 3,
+                subcategoryName: "Comic",
+                categoryID: 1,
+            },
+        },
         rewards: {
             2: {
                 id: 2,
@@ -61,6 +75,28 @@
                 minAmount: 200,
             },
         },
+        Items: {
+             1: {
+                 id: 1,
+                 itemName: "Spider Man Comic",
+             },
+             2: {
+                 id: 2,
+                 itemName: "LA 3 Days Trip",
+             },
+        },
+        reward_items: {
+              1: {
+                 id: 1,
+                 rewardID: 2,
+                 itemID: 2,
+              },
+              1: {
+                 id: 1,
+                 rewardID: 2,
+                 itemID: 5,
+              },
+        }
         backings: {
             2: {
                 id: 2,
@@ -75,32 +111,8 @@
                 backing_amount: 500,
             },
         },
-        updates: {
-            2: {
-                id: 2,
-                update: "This update contains ...",
-                projectId: 1;
-            },
-            10: {
-                id: 10,
-                update: "This update contains ...",
-                projectId: 2;
-            },
-        },
-        comments: {
-            1: {
-                id: 1,
-                comment: "This is so cool!",
-                projectId: 2,
-                commenter_id: 10,
-            },
-            2: {
-                id: 2,
-                comment: "This is so useful for my game!",
-                projectId: 1,
-                commenterId: 20,
-            },
-        },
+       
+       
     },
     ui: {
         loading: true/false,
