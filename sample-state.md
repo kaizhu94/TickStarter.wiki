@@ -111,8 +111,6 @@
                 backing_amount: 500,
             },
         },
-       
-       
     },
     ui: {
         loading: true/false,
