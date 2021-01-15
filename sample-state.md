@@ -85,7 +85,7 @@
                  itemName: "LA 3 Days Trip",
              },
         },
-        reward_items: {
+        rewardItems: {
               1: {
                  id: 1,
                  rewardID: 2,
@@ -96,7 +96,7 @@
                  rewardID: 2,
                  itemID: 5,
               },
-        }
+        },
         backings: {
             2: {
                 id: 2,
