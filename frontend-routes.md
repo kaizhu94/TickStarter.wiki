@@ -9,19 +9,15 @@
         * SearchBar
         * Login/Logout
       * main page
-
+***
 * `/`
-  * Home Page
-    * `NavBar Component`
-      * `Dicscover Form`
-      * `Start Projet Link`
-      * `Search Nav Bar`
-      * `login or logout`
-    * `Categories Component`
+  *App
 * `/login`
   * `Session Form`
 * `/Signup`
   * `Session Form`
+***
+
 * `/profile/:id`
   * `Profile Component`
      * `Created Project Index`
