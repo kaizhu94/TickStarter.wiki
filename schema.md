@@ -25,7 +25,7 @@
 | `risks`          | text      |                       |
 | `goal`           | integer   |                       |
 | `end_date`       | datetime  |                       |
-| `location`       | string    | not null                       |
+| `location_id`    | integer   | not null                       |
 | `launch_date`    | datetime  |                       |
 | `published`      | boolean   | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
@@ -34,9 +34,19 @@
 | `update_at`      | datetime  | not null                       |
 * index on `project_name`
 * index on `founder_id`
-* index on `catagory_id` 
+* index on `location_id`
+* index on `subcatagory_id` 
+* `location_id` references `locations`
 * `founder_id` references `users`
 * `subcatagory_id` references `subcategories`
+
+## **`locations`**
+| column name     | data type | details                 |
+|-----------------|-----------|-------------------------|
+| `id`            | integer   | not null, primary key   |
+| `location`      | string    | not null, index, unique |
+| `create_at`     | datetime      | not null                |
+| `update_at`     | datetime      | not null                |
 
 ## **`categories`**
 | column name     | data type | details                 |
@@ -120,3 +130,4 @@
 1. Only need a subtitle, location, subcategory to start a project. 
 2. Added `published` in `projects` because we need to know it is published or not. 
 3. Project has access to both `rewards` and `items`, `rewards` can use `items` through their joins table
+4. create a location table, so that it is easy to build a drop-down in project creation.
