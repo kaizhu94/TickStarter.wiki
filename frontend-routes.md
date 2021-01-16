@@ -33,14 +33,14 @@
 
 * `/profile/:id` (note: click on profile tab will direct to this route)
   * `Profile Component`
-     * `Created Project Index`
-       * `Created Project Index Item`
-     * `Bakced Project Index`
-       * `Backed Project Index Item`
+     * `CreatedProjectIndex`
+       * `CreatedProjectIndexItem`
+     * `BakcedProjectIndex`
+       * `BackedProjectIndexItem`
 * `/profile/:userId/projects/:id/edit` (note: click on a project will direct to this route)
   * `ProjectFormContainer`
-    * `Project Form Index`
-      * `Project Form Index Item`
+    * `ProjectFormIndex`
+      * `ProjectFormIndexItem`
 
 ***
 
@@ -48,14 +48,17 @@
   * `Project Component`
     * `ProjetBackRewardContainer`
 * `/projects/:id/back`
-  * `Project Back Reward Index`
-    * `Project Back Reward Index Item`
+  * `ProjectBackRewardIndex`
+    * `ProjectBackRewardIndexItem`
 
 ***
+* `/discover/advanced` (note: use the search bar will direct to this)
+  * `AdvancedProjectsIndex`
+    * `AdvancedProjectIndexItem`
 * `/discover/categories` (note: click on explore tab will hit on this)
   * `SubcategoriesIndex`
     * `SubcategoriesIndexItem`
 * `/discover/categories/:id`(note: click on subcategory will direct to this)
-  * `Projects Index`
-    * `Project Index Item`
+  * `CategoriedProjectsIndex`
+    * `CategoriedProjectIndexItem`
 
