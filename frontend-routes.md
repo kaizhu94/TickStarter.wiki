@@ -1,14 +1,14 @@
 # Frontend Routes
 
 * Components Structure:
-  * Root
-    * App
-      * NavBar
-        * ExploreTab
-        * StartProjectTab
-        * SearchBar
-        * Login/Profile (note: login will show profile tab)
-          * Logout
+  * `Root`
+    * `App`
+      * `NavBar`
+        * `ExploreTab`
+        * `StartProjectTab`
+        * `SearchBar`
+        * `Login/Profile` (note: login will show profile tab)
+          * `Logout`
       * home page
 
 ***
