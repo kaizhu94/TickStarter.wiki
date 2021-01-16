@@ -102,8 +102,8 @@
                  rewardID: 2,
                  itemID: 2,
               },
-              1: {
-                 id: 1,
+              2: {
+                 id: 2,
                  rewardID: 2,
                  itemID: 5,
               },
