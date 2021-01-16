@@ -4,7 +4,7 @@
   * `Root`
     * `App`
       * `NavBar`
-        * `ExploreTab`
+        * `DiscoverTab`
         * `StartProjectTab`
         * `SearchBar`
         * `Login/Profile` (note: login will show profile tab)
@@ -55,7 +55,7 @@
 * `/discover/advanced` (note: use the search bar will direct to this)
   * `AdvancedProjectsIndex`
     * `AdvancedProjectIndexItem`
-* `/discover/categories` (note: click on explore tab will hit on this)
+* `/discover/categories` (note: click on discover tab will hit on this)
   * `SubcategoriesIndex`
     * `SubcategoriesIndexItem`
 * `/discover/categories/:id`(note: click on subcategory will direct to this)
