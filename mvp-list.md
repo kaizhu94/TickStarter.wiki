@@ -38,3 +38,6 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * Users can switch the site to dark mode.
 ### **Bonus 2: Scroller**
 * Display random project at the bottom of the page within a scroller.
+
+
+1. Replaced Expolore with more appropriate word Discover.
