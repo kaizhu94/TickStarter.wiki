@@ -29,6 +29,7 @@
   * `Project Back Reward Index`
     * `Project Back Reward Index Item`
 * `/discover/categories/:id`
+  * `NavBar Component`
   * `Projects Index`
     * `Project Index Item`
 
