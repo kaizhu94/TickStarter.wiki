@@ -17,14 +17,16 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * Logged in user can back other user's projects.
 * Each backing should be combined with a corresponding reward to the backer.
 
-### **5. Explore and Search (01/26/2021, 2 days)**
-* Under explore, all projects should be organized by categories.
+### **5. Discover and Search (01/26/2021, 2 days)**
+* Under discover, all projects should be organized by categories.
 * Each category has its sub-categories.
-* To explore, users should pick a sub-category and display all matched projects.
+* To discover, users should pick a category and sub-category, that will display all matched projects.
 * All users can view all the published projects.
 * Users can use the search bar to search projects:
-  1. Search results should be filtered by sub-category, then by location.
-  2. Search results should be sorted by Magic(random), End Date, Most Backer, or Most Found.
+  1. User should input the keyword.
+  2. Search results should match projects that include this keyword from the user input.
+  1. Search results can be further filtered by category types and sub-category types, then by locations.
+  2. Search results should be sorted by Magic(random is the default), End Date, Most Backer, or Most Found.
   
 ### **6. User Profile (01/28/2021, 1 day)**
 * Users can see a list of their own projects.
