@@ -20,7 +20,7 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 ### **5. Explore and Search (01/26/2021, 2 days)**
 * Under explore, all projects should be organized by categories.
 * Each category has its sub-categories.
-* TO explore, users should pick a sub-category and display all matched projects.
+* To explore, users should pick a sub-category and display all matched projects.
 * All users can view all the published projects.
 * Users can use the search bar to search projects:
   1. Search results should be filtered by sub-cetegory, then by location.
