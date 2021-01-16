@@ -37,7 +37,7 @@
        * `CreatedProjectIndexItem`
      * `BakcedProjectIndex`
        * `BackedProjectIndexItem`
-* `/profile/:userId/projects/:id/edit` (note: click on a project on profile will direct to this route)
+* `/profile/:userId/projects/:id/edit` (note: click on a created project on profile will direct to this route)
   * `ProjectFormContainer`
     * `ProjectFormIndex`
       * `ProjectFormIndexItem`
