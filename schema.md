@@ -47,6 +47,7 @@
 | `location`      | string    | not null, index, unique |
 | `create_at`     | datetime      | not null                |
 | `update_at`     | datetime      | not null                |
+* index on `location, unique: true`
 
 ## **`categories`**
 | column name     | data type | details                 |
