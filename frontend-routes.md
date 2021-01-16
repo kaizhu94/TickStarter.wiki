@@ -1,28 +1,20 @@
 # Frontend Routes
 
-* /
-  * Splash
-* /login
-  * Session Form
-* /Signup
-  * Session Form
-* /users/:userId
-  * ProfileComponent
-  * ProjectIndex
-    * ProjectIndexItem
-* /project/new
-  * ProjectForm
-* /project/:projectId
-  * ProjectShow
-* /project/:projectId/edit
-  * ProjectForm
-* /project/:projectID/back
-  * RewardIndex
-    * RewardIndexItem
-    * BackingForm
-* /discover/categories
-  * CategoryIndex
-    * CategoryIndexItem
-* /discover/categories/:subcategoryID
-  * ProjectIndex
-    * ProjectIndexItem
+* `/`
+  * `Splash`
+* `/login`
+  * `Session Form`
+* `/Signup`
+  * `Session Form`
+* `/profile/:id`
+  * `ProfileConatiner`
+      * `Profile Component`
+        * `ProjectIndexContainer`
+           * `Project Index`
+             * `Project Index Item`
+        * Note: show list of projects
+* `/project/:id`
+  * ``
+
+* `/discover/`
+
