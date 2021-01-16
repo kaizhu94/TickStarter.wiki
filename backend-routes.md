@@ -27,23 +27,23 @@
 * `DELETE /api/categories/:id` - delete a category
 
 ### `subcategories`
-* GET `/api/subcategories` - return all subcategories
-* POST `/api/subcategories` - creates a subcategory
-* POST `/api/subcategories/:id` - return a subcategory
-* DELETE `/api/subcategories/:id` - delete a subcategory
+* `GET /api/subcategories` - return all subcategories
+* `POST /api/subcategories` - creates a subcategory
+* `POST /api/subcategories/:id` - return a subcategory
+* `DELETE /api/subcategories/:id` - delete a subcategory
 
 ### `rewards`
 * `GET /api/rewards` - return all rewards
 * `POST /api/rewards` - creates a reward
 * `POST /api/rewards/:id` - return a reward
-* `PATCH /api/rewards/:id - edits a reward
+* `PATCH /api/rewards/:id` - edits a reward
 * `DELETE /api/rewards/:id` - delete a reward
 
 ### `items`
 * `GET /api/items` - return all items
 * `POST /api/items` - creates an item
 * `POST /api/items/:id` - return an item
-* `PATCH /api/items/:id - edits an item
+* `PATCH /api/items/:id` - edits an item
 * `DELETE /api/items/:id` - delete an item
 
 
