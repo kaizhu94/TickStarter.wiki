@@ -18,14 +18,16 @@
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
 | `id`             | integer   | not null, primary key          |
-| `project_name`   | string    | not null, indexed, unique      |
-| `subtitle`       | string    | not null                       |
-| `description`    | string    | not null                       |
-| `risks`          | text      | not null                       |
-| `goal`           | integer   | not null                       |
-| `end_date`       | datetime  | not null                       |
+| `project_name`   | string    | indexed, unique      |
+| `title`       | string    |                    |
+| `subtitle`       | string    | not null                  |
+| `description`    | string    |                        |
+| `risks`          | text      |                       |
+| `goal`           | integer   |                       |
+| `end_date`       | datetime  |                       |
 | `location`       | string    | not null                       |
-| `launch`         | boolean   | not null                       |
+| `launch_date`    | datetime  |                       |
+| `published`      | boolean   | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
 | `subcatagory_id`    | integer   | not null, indexed, foreign key |
 | `create_at`      | datetime  | not null                       |
@@ -61,8 +63,9 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `project_id` | integer   | not null, indexed, foreign key |
-| `reward`     | text      | not null                       |
-| `min_amount` | float     | not null                       |
+| `title`      | text      | not null                       |
+| `description`| text      |                                |
+| `amount`     | float    | not null                       |
 | `create_at`  | integer   | not null                       |
 | `update_at`  | integer   | not null                       |
 * index on `project_id`
