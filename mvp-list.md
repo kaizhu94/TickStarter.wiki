@@ -23,12 +23,12 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * To explore, users should pick a sub-category and display all matched projects.
 * All users can view all the published projects.
 * Users can use the search bar to search projects:
-  1. Search results should be filtered by sub-cetegory, then by location.
+  1. Search results should be filtered by sub-category, then by location.
   2. Search results should be sorted by Magic(random), End Date, Most Backer, or Most Found.
   
 ### **6. User Profile (01/28/2021, 1 day)**
-* Users have a list of their own projects.
-* Users have a list of projects they backed up with.
+* Users can see a list of their own projects.
+* Users can see a list of projects they backed up with.
 
 ### **7. Production README (01/29/2021, 0.5 day)**
 
