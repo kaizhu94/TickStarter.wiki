@@ -11,7 +11,7 @@
       * main page
 ***
 * `/`
-  *App
+  * App
 * `/login`
   * `Session Form`
 * `/Signup`
