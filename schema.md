@@ -65,7 +65,7 @@
 | `project_id` | integer   | not null, indexed, foreign key |
 | `title`      | text      | not null                       |
 | `description`| text      |                                |
-| `estimated delivery`| date | not null
+| `estimated_delivery`| date | not null
 | `amount`     | float    | not null                       |
 | `create_at`  | integer   | not null                       |
 | `update_at`  | integer   | not null                       |
