@@ -131,6 +131,6 @@
         userSignUpForm: ["Password is too short (minimum is 6 characters), Password confirmation doesn't match Password, Password confirmation is too short (minimum is 6 characters), Email must be a valid email address, Name is required, Name is too short (minimum is 1 character)"],
         searchForm: ["Oops! Looks like we couldn’t find any results. Why not change some things around or broaden your search?"],
       },
-    session: { currentUserId: 25 }
+    session: { currentUserId: 12 }
 }
 ```
