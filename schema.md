@@ -25,7 +25,7 @@
 | `risks`          | text      |                       |
 | `goal`           | integer   |                       |
 | `end_date`       | datetime  |                       |
-| `location_id`    | integer   | not null                       |
+| `location_id`    | integer   | not null, indexed, foreign key |
 | `launch_date`    | datetime  |                       |
 | `published`      | boolean   | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
