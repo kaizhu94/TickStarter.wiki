@@ -1,20 +1,34 @@
 # Frontend Routes
 
 * `/`
-  * `Splash`
+  * Home Page
+    * `NavBar Component`
+      * `Dicscover Form`
+      * `Start Projet Link`
+      * `Search Nav Bar`
+      * `login or logout`
+    * `Categories Component`
 * `/login`
   * `Session Form`
 * `/Signup`
   * `Session Form`
 * `/profile/:id`
-  * `ProfileConatiner`
-      * `Profile Component`
-        * `ProjectIndexContainer`
-           * `Project Index`
-             * `Project Index Item`
-        * Note: show list of projects
-* `/project/:id`
-  * ``
-
-* `/discover/`
+  * `Profile Component`
+     * `Created Project Index`
+       * `Created Project Index Item`
+     * `Bakced Project Index`
+       * `Backed Project Index Item`
+* `/projects/:id`
+  * `Project Component`
+    * `ProjetBackRewardContainer`
+* `/projects/:id/edit`
+  * `ProjectFormContainer`
+    * `Project Form Index`
+      * `Project Form Index Item`
+* `/projects/:id/back`
+  * `Project Back Reward Index`
+    * `Project Back Reward Index Item`
+* `/discover/categories/:id`
+  * `Projects Index`
+    * `Project Index Item`
 
