@@ -65,6 +65,7 @@
 | `project_id` | integer   | not null, indexed, foreign key |
 | `title`      | text      | not null                       |
 | `description`| text      |                                |
+| `estimated delivery`| date | not null
 | `amount`     | float    | not null                       |
 | `create_at`  | integer   | not null                       |
 | `update_at`  | integer   | not null                       |
@@ -76,21 +77,30 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `item_name` | string    | not null, indexed     |
+| `project_id`| integer   | not null, index, primary key|
 | `create_at` | datetime      | not null              |
 | `update_at` | datetime      | not null              |
+* index on `item_name`
+* index on `project_id`
+* `project_id` references `project_id`
 
-## **`reward_items`**
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`        | integer   | not null, primary key          |
-| `reward_id` | integer   | not null, indexed, foreign key |
-| `item_id`   | integer   | not null, indexed, foreign key |
-| `create_at` | datetime      | not null                       |
-| `update_at` | datetime      | not null                       |
+## **`rewards_items`**
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| `id`        | integer   | not null, primary key |
+| `rewards_id` | integer  | not null, indexed, foreign key     |
+| `items_id` | integer   | not null, indexed, primary key|
+| `create_at` | datetime      | not null              |
+| `update_at` | datetime      | not null              |
+* joins table of `rewards` and `items`
 * index on `reward_id`
-* index on `item_id`
-* `reward_id` references `rewards`
-* `item_id` references `items`
+* index on `items_id`
+* `rewards_id` references `rewards_id`
+* `items_id` references `items_id`
+
+
+
+
 
 ## **`backings`**
 | column name      | data type | details                        |
@@ -104,4 +114,6 @@
 * index on `backer_id`
 * `backer_id` references `users`
 * `reward_id` references `rewards`
+
+
 
