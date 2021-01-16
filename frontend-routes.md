@@ -18,13 +18,13 @@
        * `Created Project Index Item`
      * `Bakced Project Index`
        * `Backed Project Index Item`
-* `/projects/:id`
-  * `Project Component`
-    * `ProjetBackRewardContainer`
 * `/projects/:id/edit`
   * `ProjectFormContainer`
     * `Project Form Index`
       * `Project Form Index Item`
+* `/projects/:id`
+  * `Project Component`
+    * `ProjetBackRewardContainer`
 * `/projects/:id/back`
   * `Project Back Reward Index`
     * `Project Back Reward Index Item`
