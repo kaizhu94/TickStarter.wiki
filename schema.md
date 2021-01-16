@@ -117,3 +117,6 @@
 
 
 
+1. Only need a subtitle, location, subcategory to start a project. 
+2. Added `published` in `projects` because we need to know it is published or not. 
+3. Project has access to both `rewards` and `items`, `rewards` can use `items` through their joins table
