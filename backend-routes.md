@@ -18,7 +18,14 @@
 * `GET /api/projects/:id` - returns a project's info
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edits a project
-* `DELETE/api/projects/:id` - deletes a project
+* `DELETE /api/projects/:id` - deletes a project
+
+### `locations`
+* `GET /api/locations` - return all locations
+* `GET /api/locations/:id` - returns a location's info
+* `POST /api/locations` - creates a location
+* `PATCH /api/locations/:id` - edits a location
+* `DELETE /api/locations/:id` - deletes a location
 
 ### `categories`
 * `GET /api/categories` - return all categories
@@ -51,6 +58,7 @@
 * `GET /api/backings` - return all backings
 * `POST /api/backings` - creates a backing
 * `POST /api/backings/:id` - return a backing
+* `PATCH /api/backings/:id` - edits a backings
 * `DELETE /api/backings/:id` - delete a backings
 
 
