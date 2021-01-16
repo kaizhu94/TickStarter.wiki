@@ -52,8 +52,10 @@
     * `Project Back Reward Index Item`
 
 ***
-
-* `/discover/categories/:id`
+* `/discover/categories` (note: click on explore tab will hit on this)
+  * `SubcategoriesIndex`
+    * `SubcategoriesIndexItem`
+* `/discover/categories/:id`(note: click on subcategory will direct to this)
   * `Projects Index`
     * `Project Index Item`
 
