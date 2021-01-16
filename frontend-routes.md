@@ -1,5 +1,15 @@
 # Frontend Routes
 
+* Components Structure:
+  * Root
+    * App
+      * NavBar
+        * ExploreTab
+        * StartProjectTab
+        * SearchBar
+        * Login/Logout
+      * main page
+
 * `/`
   * Home Page
     * `NavBar Component`
