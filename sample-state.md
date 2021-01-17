@@ -46,6 +46,29 @@
                 email: "banana99@ff.com",
             },
         },
+        likes: {
+            1: {
+                id: 1,
+                isLike: null,
+                projectId: 20,
+                userId: 2,
+            },
+            2: {
+                id: 2,
+                isLike: true,
+                projectId: 26,
+                userId: 15,
+            },
+        },
+        locations: {
+            1: {
+                id: 1,
+                location: United States,
+            },
+            2: {
+                id: 2,
+                location: Canada,
+        },
         categories: {
             2: {
                 id: 2,
@@ -134,3 +157,5 @@
     session: { currentUserId: 12 }
 }
 ```
+
+1. Added in likes and locations based on MVP Update
