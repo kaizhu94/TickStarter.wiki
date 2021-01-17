@@ -20,6 +20,13 @@
 * `PATCH /api/projects/:id` - edits a project
 * `DELETE /api/projects/:id` - deletes a project
 
+### `likes`
+* `GET /api/likes` - return all likes
+* `GET /api/likes/:id` - returns a single like
+* `POST /api/likes` - creates a like relationship
+* `PATCH /api/likes/:id` - edits a like
+* `DELETE /api/likes/:id` - deletes a like
+
 ### `locations`
 * `GET /api/locations` - return all locations
 * `GET /api/locations/:id` - returns a location's info
@@ -64,3 +71,4 @@
 
 
 1. not sure if we need to get all users
+2. Add like
