@@ -41,6 +41,8 @@
   * `ProjectFormContainer`
     * `ProjectFormIndex`
       * `ProjectFormIndexItem`
+* `/profile/:userId/projects/new` 
+  * `NewProjectForm`
 
 ***
 
@@ -50,6 +52,8 @@
 * `/projects/:id/back` (note: click on back)
   * `ProjectBackRewardIndex`
     * `ProjectBackRewardIndexItem`
+      * `BackCreateForm`
+
 
 ***
 * `/discover/advanced` (note: use the search bar will direct to this)
