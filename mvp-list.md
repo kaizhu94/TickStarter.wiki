@@ -28,9 +28,9 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
   1. Search results can be further filtered by category types and sub-category types, then by locations.
   2. Search results should be sorted by Magic(random is the default), End Date, Most Backer, or Most Found.
   
-### **6. User Profile (01/28/2021, 1 day)**
-* Users can see a list of their own projects.
-* Users can see a list of projects they backed up with.
+### **6. Likes (01/28/2021, 1 day)**
+* Users can like or dislike a project.
+* Search function can add likes filter to provide a list of projects similar to liked projects.
 
 ### **7. Production README (01/29/2021, 0.5 day)**
 
