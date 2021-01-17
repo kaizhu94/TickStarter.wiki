@@ -13,7 +13,7 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * The project should display the status of funding, the number of backers, the timer, and some other details about the project if given.
 * The project will end by the timer set by the founder.
 
-### **3. Backings(01/25/2021, 1 day)**
+### **4. Backings(01/25/2021, 1 day)**
 * Logged in user can back other user's projects.
 * Each backing should be combined with a corresponding reward to the backer.
 
