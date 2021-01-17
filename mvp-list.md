@@ -41,3 +41,4 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 
 
 1. Replaced Expolore with more appropriate word Discover.
+2. Remove profile, and add likes in MVP.
