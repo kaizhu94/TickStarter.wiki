@@ -63,11 +63,11 @@
         locations: {
             1: {
                 id: 1,
-                location: United States,
+                location: "United States",
             },
             2: {
                 id: 2,
-                location: Canada,
+                location: "Canada",
         },
         categories: {
             2: {
