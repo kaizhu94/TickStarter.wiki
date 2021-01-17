@@ -40,6 +40,21 @@
 * `founder_id` references `users`
 * `subcatagory_id` references `subcategories`
 
+## **`likes`**
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| is_like     | boolean   |                                |
+| project_id  | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
+| create_at   | date      | not null                       |
+| update_at   | date      | not null                       |
+* index on `project_id`
+* index on `user_id`
+* `project_id  ` references `projects`
+* `user_id` references `users`
+
+
 ## **`locations`**
 | column name     | data type | details                 |
 |-----------------|-----------|-------------------------|
@@ -131,4 +146,5 @@
 1. Only need a subtitle, location, subcategory to start a project. 
 2. Added `published` in `projects` because we need to know it is published or not. 
 3. Project has access to both `rewards` and `items`, `rewards` can use `items` through their joins table
-4. create a location table, so that it is easy to build a drop-down in project creation.
+4. Create a location table, so that it is easy to build a drop-down in project creation.
+5. Added a likes table, is_like can be true, false or null. 
