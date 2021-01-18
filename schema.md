@@ -1,5 +1,7 @@
 # Postgres Database Schema
 
+***
+
 ## **`users`**
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
@@ -13,6 +15,8 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+***
 
 ## **`projects`**
 | column name      | data type | details                        |
@@ -40,6 +44,8 @@
 * `founder_id` references `users`
 * `catagory_id` references `categories`
 
+***
+
 ## **`likes`**
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -51,9 +57,10 @@
 | update_at   | date      | not null                       |
 * index on `project_id`
 * index on `user_id`
-* `project_id  ` references `projects`
+* `project_id` references `projects`
 * `user_id` references `users`
 
+***
 
 ## **`locations`**
 | column name     | data type | details                 |
@@ -63,6 +70,8 @@
 | `create_at`     | datetime      | not null                |
 | `update_at`     | datetime      | not null                |
 * index on `location, unique: true`
+
+***
 
 ## **`categories`**
 | column name     | data type | details                 |
@@ -75,16 +84,7 @@
 * index on `category_name, unique: true`
 * `parent_id` references `categories` (note: categories will become a self-join table, the category has a parent means it is a subcategory. Otherwise, it is a parent category.)
 
-## **`subcategories`**
-| column name        | data type | details                        |
-|--------------------|-----------|--------------------------------|
-| `id`               | integer   | not null, primary key          |
-| `subcategpry_name` | string    | not null, indexed, foreign key |
-| `category_id`      | integer   | not null, indexed, foreign key |
-| `create_at`        | datetime      | not null                       |
-| `update_at`        | datetime      | not null                       |
-* index on `subcategory_name, unique: true`
-* `category_id` references `categories`
+***
 
 ## **`rewards`**
 | column name  | data type | details                        |
@@ -100,6 +100,8 @@
 * index on `project_id`
 * `project_id` references `projects`
 
+***
+
 ## **`items`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -111,6 +113,8 @@
 * index on `item_name`
 * index on `project_id`
 * `project_id` references `project_id`
+
+***
 
 ## **`rewards_items`**
 | column name | data type | details               |
@@ -126,9 +130,7 @@
 * `rewards_id` references `rewards_id`
 * `items_id` references `items_id`
 
-
-
-
+***
 
 ## **`backings`**
 | column name      | data type | details                        |
@@ -143,6 +145,8 @@
 * index on `reward_id`
 * `backer_id` references `users`
 * `reward_id` references `rewards`
+
+***
 
 
 
