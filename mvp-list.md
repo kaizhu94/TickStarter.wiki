@@ -11,6 +11,7 @@ Tickstarter, a Kickstarter clone, is a platform application that allows individu
 * Logged in user can create a new project.
 * Logged in user can update their projects.
 * The project should display the status of funding, the number of backers, the timer, and some other details about the project if given.
+* Users can edit their projects.
 * The project will end by the timer set by the founder.
 
 ### **4. Backings(01/25/2021, 1 day)**
