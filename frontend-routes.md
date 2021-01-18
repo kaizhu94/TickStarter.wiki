@@ -9,14 +9,19 @@
         * `SearchBar`
         * `Login/Profile` (note: login will show profile tab)
           * `Logout`
-      * home page
+      * `Homepage`
+        * `CategoryIndex`
+        * `Featured Project`
+        * `RECOMMENDED Project`
 
 ***
 
 * `/`
-  * `Splash`
+  * `home`
+
 * `/login`
   * `Session Form`
+
 * `/Signup`
   * `Session Form`
 
@@ -25,6 +30,7 @@
 * `/home`
    * `Featured Project`
      * `Project`
+
    * `RECOMMENDED Project`
      * `RecommendedProjectIndex`
        * `RecommendedProjectIndexItem`
@@ -37,18 +43,21 @@
        * `CreatedProjectIndexItem`
      * `BakcedProjectIndex`
        * `BackedProjectIndexItem`
-* `/profile/:userId/projects/:id/edit` (note: click on a created project on profile will direct to this route)
+
+***
+
+* `/projects/:id/edit` (note: click on a created project on profile will direct to this route)
   * `ProjectFormContainer`
     * `ProjectFormIndex`
       * `ProjectFormIndexItem`
-* `/profile/:userId/projects/new` 
-  * `NewProjectForm`
 
-***
+* `/projects/new` 
+  * `NewProjectForm`
 
 * `/projects/:id` (note: click on a project)
   * `Project Component`
     * `ProjetBackRewardContainer`
+
 * `/projects/:id/back` (note: click on back)
   * `ProjectBackRewardIndex`
     * `ProjectBackRewardIndexItem`
@@ -59,10 +68,12 @@
 * `/discover/advanced` (note: use the search bar will direct to this)
   * `AdvancedProjectsIndex`
     * `AdvancedProjectIndexItem`
+
 * `/discover/categories` (note: click on discover tab will hit on this)
-  * `SubcategoriesIndex`
-    * `SubcategoriesIndexItem`
-* `/discover/categories/:id`(note: click on subcategory will direct to this)
+  * `CategoriesIndex`
+    * `CategoriesIndexItem`
+
+* `/discover/categories/:id`(note: click on category will direct to this)
   * `CategoriedProjectsIndex`
     * `CategoriedProjectIndexItem`
 
