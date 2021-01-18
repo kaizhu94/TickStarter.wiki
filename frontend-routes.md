@@ -30,7 +30,6 @@
 * `/home`
    * `Featured Project`
      * `Project`
-
    * `RECOMMENDED Project`
      * `RecommendedProjectIndex`
        * `RecommendedProjectIndexItem`
