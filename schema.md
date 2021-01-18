@@ -29,16 +29,16 @@
 | `launch_date`    | datetime  |                       |
 | `published`      | boolean   | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
-| `subcatagory_id`    | integer   | not null, indexed, foreign key |
+| `catagory_id`    | integer   | not null, indexed, foreign key |
 | `create_at`      | datetime  | not null                       |
 | `update_at`      | datetime  | not null                       |
 * index on `project_name`
 * index on `founder_id`
 * index on `location_id`
-* index on `subcatagory_id` 
+* index on `catagory_id` 
 * `location_id` references `locations`
 * `founder_id` references `users`
-* `subcatagory_id` references `subcategories`
+* `catagory_id` references `categories`
 
 ## **`likes`**
 | column name | data type | details                        |
@@ -69,9 +69,11 @@
 |-----------------|-----------|-------------------------|
 | `id`            | integer   | not null, primary key   |
 | `category_name` | string    | not null, index, unique |
+| `parent_id` | integer    |      |
 | `create_at`     | datetime      | not null                |
 | `update_at`     | datetime      | not null                |
 * index on `category_name, unique: true`
+* `parent_id` references `categories` (note: categories will become a self-join table, the category has a parent means it is a subcategory. Otherwise, it is a parent category.)
 
 ## **`subcategories`**
 | column name        | data type | details                        |
@@ -118,7 +120,7 @@
 | `items_id` | integer   | not null, indexed, primary key|
 | `create_at` | datetime      | not null              |
 | `update_at` | datetime      | not null              |
-* joins table of `rewards` and `items`
+* joins-table of `rewards` and `items`
 * index on `reward_id`
 * index on `items_id`
 * `rewards_id` references `rewards_id`
@@ -138,6 +140,7 @@
 | `create_at`      | datetime      | not null                       |
 | `update_at`      | datetime      | not null                       |
 * index on `backer_id`
+* index on `reward_id`
 * `backer_id` references `users`
 * `reward_id` references `rewards`
 
@@ -147,4 +150,5 @@
 2. Added `published` in `projects` because we need to know it is published or not. 
 3. Project has access to both `rewards` and `items`, `rewards` can use `items` through their joins table
 4. Create a location table, so that it is easy to build a drop-down in project creation.
-5. Added a likes table, is_like can be true, false or null. 
+5. Added a likes table, is_like can be true, false, or null. 
+6. make categories a self-join table.
