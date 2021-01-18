@@ -72,23 +72,13 @@
         categories: {
             2: {
                 id: 2,
-                categoryName: "Games"
+                categoryName: "Liva Games",
+                parentId: 6,
             },
             4: {
                 id: 4,
-                categoryName: "Design & Tech"
-            },
-        },
-        subcategories: {
-            1: {
-                id: 1,
-                subcategoryName: "Games",
-                categoryID: 2,
-            },
-            3: {
-                id: 3,
-                subcategoryName: "Comic",
-                categoryID: 1,
+                categoryName: "Design & Tech",
+                parenId: null,
             },
         },
         rewards: {
@@ -159,3 +149,5 @@
 ```
 
 1. Added in likes and locations based on MVP Update
+2. Add session state
+3. Remove subcategories and add parentId into categories.
