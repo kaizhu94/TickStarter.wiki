@@ -22,7 +22,6 @@
 * `DELETE /api/projects/:id` - deletes a project
 
 ### `likes`
-* `GET /api/likes` - return all likes
 * `GET /api/likes/:id` - returns a single like
 * `POST /api/likes` - creates a like relationship
 * `PATCH /api/likes/:id` - edits a like
@@ -30,10 +29,7 @@
 
 ### `locations`
 * `GET /api/locations` - return all locations
-* `GET /api/locations/:id` - returns a location's info
-* `POST /api/locations` - creates a location
-* `PATCH /api/locations/:id` - edits a location
-* `DELETE /api/locations/:id` - deletes a location
+
 
 ### `categories`
 * `GET /api/categories` - return all categories
@@ -64,7 +60,9 @@
 
 
 1. not sure if we need to get all users
-2. Added like
+2. Added likes 
 3. Remove subcategories based on the schema changed
 4. take out edit for backing
 5. take out the edit and update from the category.
+6. remove `GET /api/like` because we don't need an index of likes
+7. Location will only have an index route, locations will be set by seed
