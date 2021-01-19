@@ -16,8 +16,7 @@
 
 ***
 
-* `/`
-  * `home`
+
 
 * `/login`
   * `Session Form`
