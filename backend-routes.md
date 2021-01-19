@@ -64,5 +64,5 @@
 3. Remove subcategories based on the schema changed
 4. take out edit for backing
 5. take out the edit and update from the category.
-6. remove `GET /api/like` because we don't need an index of likes
+6. remove `GET /api/likes` because we don't need an index of likes
 7. Location will only have an index route, locations will be set by seed
