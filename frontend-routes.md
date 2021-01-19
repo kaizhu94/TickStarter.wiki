@@ -9,10 +9,7 @@
         * `SearchBar`
         * `Login/Profile` (note: login will show profile tab)
           * `Logout`
-      * `Homepage`
-        * `CategoryIndex`
-        * `Featured Project`
-        * `RECOMMENDED Project`
+      * [main content]
 
 ***
 
