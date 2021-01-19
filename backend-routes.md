@@ -12,9 +12,10 @@
 ### `users`
 * `POST /api/users` - Sign up user's page
 * `GET /apo/users/:id` - returns a user's info
+* `PATCH /api/users/:id` - edits a user
 
 ### `projects`
-* `GET /api/projects` - return all projects
+* `GET /api/users/:id/projects` - return all projects for a user
 * `GET /api/projects/:id` - returns a project's info
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edits a project
@@ -36,27 +37,20 @@
 
 ### `categories`
 * `GET /api/categories` - return all categories
-* `POST /api/categories` - creates a category
-* `POST /api/categories/:id` - return a category
-* `DELETE /api/categories/:id` - delete a category
+* `GET /api/categories/:id` - return a category
 
-### `subcategories`
-* `GET /api/subcategories` - return all subcategories
-* `POST /api/subcategories` - creates a subcategory
-* `POST /api/subcategories/:id` - return a subcategory
-* `DELETE /api/subcategories/:id` - delete a subcategory
 
 ### `rewards`
 * `GET /api/rewards` - return all rewards
 * `POST /api/rewards` - creates a reward
-* `POST /api/rewards/:id` - return a reward
+* `GET /api/rewards/:id` - return a reward
 * `PATCH /api/rewards/:id` - edits a reward
 * `DELETE /api/rewards/:id` - delete a reward
 
 ### `items`
 * `GET /api/items` - return all items
 * `POST /api/items` - creates an item
-* `POST /api/items/:id` - return an item
+* `GET /api/items/:id` - return an item
 * `PATCH /api/items/:id` - edits an item
 * `DELETE /api/items/:id` - delete an item
 
@@ -64,11 +58,13 @@
 ### `backings`
 * `GET /api/backings` - return all backings
 * `POST /api/backings` - creates a backing
-* `POST /api/backings/:id` - return a backing
-* `PATCH /api/backings/:id` - edits a backings
+* `GET /api/backings/:id` - return a backing
 * `DELETE /api/backings/:id` - delete a backings
 
 
 
 1. not sure if we need to get all users
-2. Add like
+2. Added like
+3. Remove subcategories based on the schema changed
+4. take out edit for backing
+5. take out the edit and update from the category.
