@@ -9,7 +9,7 @@
         * `SearchBar`
         * `Login/Profile` (note: login will show profile tab)
           * `Logout`
-      * [main content]
+      * [main contents]
 
 ***
 
