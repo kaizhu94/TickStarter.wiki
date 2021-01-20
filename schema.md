@@ -65,7 +65,7 @@
 | column name     | data type | details                 |
 |-----------------|-----------|-------------------------|
 | `id`            | integer   | not null, primary key   |
-| `location`      | string    | not null, index, unique |
+| `location`      | string    | not null, indexed, unique |
 | `create_at`     | datetime      | not null                |
 | `update_at`     | datetime      | not null                |
 * index on `location, unique: true`
