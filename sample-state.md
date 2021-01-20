@@ -10,7 +10,7 @@
                 description: "The simplest way to play console games on your computer. ...",
                 risks: "",
                 goal: 1000000,
-                endDate: 02/10/2021,
+                endDate: '2021-12-31 23:59:59' ,
                 location: "United States",
                 launchDate: null,
                 published: false,
@@ -26,9 +26,9 @@
                 description: "This is a home gym equitment that is used for...",
                 risks: "This project may faces certain risks inluding...",
                 goal: 500000,
-                endDate: 03/15/2021,
+                endDate: '2022-01-31 23:59:59' ,
                 location: "Canada",
-                launchDate: 02/10/2021,
+                launchDate: '2021-08-15 23:59:59' ,
                 published: true,
                 founderId: 11,
                 catogoryId: 4,
@@ -85,14 +85,14 @@
             2: {
                 id: 2,
                 projectId: 1,
-                titke: "1 Nice GYM",
+                title: "1 Nice GYM",
                 description: null,
                 amount: 50,
             },
             11: {
                 id: 11,
                 projectId: 2,
-                titke: "Game Kit 1",
+                title: "Game Kit 1",
                 description: "This reward includes ...",
                 minAmount: 200,
             },
@@ -148,6 +148,10 @@
 }
 ```
 
+***
+
 1. Added in likes and locations based on MVP Update
-2. Add session state
-3. Remove subcategories and add parentId into categories.
+2. Added session state
+3. Removed subcategories and add parentId into categories.
+4. Launch date is DateTime type based on the schema.
+5. Added joins table state for rewardItems(joins of rewards and items).
