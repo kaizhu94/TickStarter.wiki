@@ -53,8 +53,8 @@
 | is_like     | boolean   |                                |
 | project_id  | integer   | not null, indexed, foreign key |
 | user_id     | integer   | not null, indexed, foreign key |
-| create_at   | date      | not null                       |
-| update_at   | date      | not null                       |
+| create_at   | datetime      | not null                       |
+| update_at   | datetime      | not null                       |
 * index on `project_id`
 * index on `user_id`
 * `project_id` references `projects`
@@ -95,8 +95,8 @@
 | `description`| text      |                                |
 | `estimated_delivery`| date | not null
 | `amount`     | float    | not null                       |
-| `create_at`  | integer   | not null                       |
-| `update_at`  | integer   | not null                       |
+| `create_at`  | datetime   | not null                       |
+| `update_at`  | datetime   | not null                       |
 * index on `project_id`
 * `project_id` references `projects`
 
