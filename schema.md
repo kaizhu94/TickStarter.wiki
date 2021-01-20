@@ -12,8 +12,7 @@
 | `session_token`   | string    | not null, indexed, unique |
 | `create_at`       | datetime  | not null                  |
 | `update_at`       | datetime  | not null                  |
-* index on `username, unique: true`
-* index on `email, unique: true`
+* index on `email, unique: true.`
 * index on `session_token, unique: true`
 
 ***
@@ -36,7 +35,7 @@
 | `catagory_id`    | integer   | not null, indexed, foreign key |
 | `create_at`      | datetime  | not null                       |
 | `update_at`      | datetime  | not null                       |
-* index on `project_name`
+* index on `project_name, unique: true`
 * index on `founder_id`
 * index on `location_id`
 * index on `catagory_id` 
@@ -107,12 +106,12 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `item_name` | string    | not null, indexed     |
-| `project_id`| integer   | not null, index, primary key|
+| `project_id`| integer   | not null, index, foreign key|
 | `create_at` | datetime      | not null              |
 | `update_at` | datetime      | not null              |
 * index on `item_name`
 * index on `project_id`
-* `project_id` references `project_id`
+* `project_id` references `projects`
 
 ***
 
@@ -121,14 +120,14 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `rewards_id` | integer  | not null, indexed, foreign key     |
-| `items_id` | integer   | not null, indexed, primary key|
+| `items_id` | integer   | not null, indexed, foreign key|
 | `create_at` | datetime      | not null              |
 | `update_at` | datetime      | not null              |
 * joins-table of `rewards` and `items`
 * index on `reward_id`
 * index on `items_id`
-* `rewards_id` references `rewards_id`
-* `items_id` references `items_id`
+* `rewards_id` references `rewards`
+* `items_id` references `items`
 
 ***
 
