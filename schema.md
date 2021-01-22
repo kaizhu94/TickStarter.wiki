@@ -49,7 +49,7 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| is_like     | boolean   |                                |
+| is_like     | boolean   | not null                              |
 | project_id  | integer   | not null, indexed, foreign key |
 | user_id     | integer   | not null, indexed, foreign key |
 | create_at   | datetime      | not null                       |
@@ -76,10 +76,11 @@
 | column name     | data type | details                 |
 |-----------------|-----------|-------------------------|
 | `id`            | integer   | not null, primary key   |
-| `category_name` | string    | not null, index, unique |
-| `parent_id` | integer    |      |
+| `category_name` | string    | not null, indexed, unique |
+| `parent_id` | integer    |  indexed    |
 | `create_at`     | datetime      | not null                |
 | `update_at`     | datetime      | not null                |
+* index on `parent_id`
 * index on `category_name, unique: true`
 * `parent_id` references `categories` (note: categories will become a self-join table, the category has a parent means it is a subcategory. Otherwise, it is a parent category.)
 
