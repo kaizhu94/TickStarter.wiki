@@ -49,7 +49,7 @@
         likes: {
             1: {
                 id: 1,
-                isLike: null,
+                isLike: false,
                 projectId: 20,
                 userId: 2,
             },
