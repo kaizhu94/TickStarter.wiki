@@ -10,8 +10,8 @@
 | `email`           | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `create_at`       | datetime  | not null                  |
-| `update_at`       | datetime  | not null                  |
+| `created_at`       | datetime  | not null                  |
+| `updated_at`       | datetime  | not null                  |
 * index on `email, unique: true.`
 * index on `session_token, unique: true`
 
@@ -33,8 +33,8 @@
 | `published`      | boolean   | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
 | `catagory_id`    | integer   | not null, indexed, foreign key |
-| `create_at`      | datetime  | not null                       |
-| `update_at`      | datetime  | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 * index on `project_name, unique: true`
 * index on `founder_id`
 * index on `location_id`
@@ -52,8 +52,8 @@
 | is_like     | boolean   | not null                              |
 | project_id  | integer   | not null, indexed, foreign key |
 | user_id     | integer   | not null, indexed, foreign key |
-| create_at   | datetime      | not null                       |
-| update_at   | datetime      | not null                       |
+| created_at   | datetime      | not null                       |
+| updated_at   | datetime      | not null                       |
 * index on `project_id`
 * index on `user_id`
 * `project_id` references `projects`
@@ -66,8 +66,8 @@
 |-----------------|-----------|-------------------------|
 | `id`            | integer   | not null, primary key   |
 | `location`      | string    | not null, indexed, unique |
-| `create_at`     | datetime      | not null                |
-| `update_at`     | datetime      | not null                |
+| `created_at`     | datetime      | not null                |
+| `updated_at`     | datetime      | not null                |
 * index on `location, unique: true`
 
 ***
@@ -78,8 +78,8 @@
 | `id`            | integer   | not null, primary key   |
 | `category_name` | string    | not null, indexed, unique |
 | `parent_id` | integer    |  indexed    |
-| `create_at`     | datetime      | not null                |
-| `update_at`     | datetime      | not null                |
+| `created_at`     | datetime      | not null                |
+| `updated_at`     | datetime      | not null                |
 * index on `parent_id`
 * index on `category_name, unique: true`
 * `parent_id` references `categories` (note: categories will become a self-join table, the category has a parent means it is a subcategory. Otherwise, it is a parent category.)
@@ -95,8 +95,8 @@
 | `description`| text      |                                |
 | `estimated_delivery`| date | not null
 | `amount`     | float    | not null                       |
-| `create_at`  | datetime   | not null                       |
-| `update_at`  | datetime   | not null                       |
+| `created_at`  | datetime   | not null                       |
+| `updated_at`  | datetime   | not null                       |
 * index on `project_id`
 * `project_id` references `projects`
 
@@ -108,8 +108,8 @@
 | `id`        | integer   | not null, primary key |
 | `item_name` | string    | not null, indexed     |
 | `project_id`| integer   | not null, index, foreign key|
-| `create_at` | datetime      | not null              |
-| `update_at` | datetime      | not null              |
+| `created_at` | datetime      | not null              |
+| `updated_at` | datetime      | not null              |
 * index on `item_name`
 * index on `project_id`
 * `project_id` references `projects`
@@ -122,8 +122,8 @@
 | `id`        | integer   | not null, primary key |
 | `rewards_id` | integer  | not null, indexed, foreign key     |
 | `items_id` | integer   | not null, indexed, foreign key|
-| `create_at` | datetime      | not null              |
-| `update_at` | datetime      | not null              |
+| `created_at` | datetime      | not null              |
+| `updated_at` | datetime      | not null              |
 * joins-table of `rewards` and `items`
 * index on `reward_id`
 * index on `items_id`
@@ -139,8 +139,8 @@
 | `backer_id`      | integer   | not null, indexed, foreign key |
 | `backing_amount` | float     | not null                       |
 | `reward_id`      | interger  | not null, indexed, foreign key |
-| `create_at`      | datetime      | not null                       |
-| `update_at`      | datetime      | not null                       |
+| `created_at`      | datetime      | not null                       |
+| `updated_at`      | datetime      | not null                       |
 * index on `backer_id`
 * index on `reward_id`
 * `backer_id` references `users`
