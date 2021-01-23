@@ -26,7 +26,7 @@
 | `subtitle`       | string    | not null                  |
 | `description`    | string    |                        |
 | `risks`          | text      |                       |
-| `goal`           | integer   |                       |
+| `goal`           | float   |                       |
 | `end_date`       | datetime  |                       |
 | `location_id`    | integer   | not null, indexed, foreign key |
 | `launch_date`    | datetime  |                       |
