@@ -107,7 +107,7 @@
 |-------------|-----------|-----------------------|
 | `id`        | integer   | not null, primary key |
 | `item_name` | string    | not null, indexed     |
-| `project_id`| integer   | not null, index, foreign key|
+| `project_id`| integer   | not null, indexed, foreign key|
 | `created_at` | datetime      | not null              |
 | `updated_at` | datetime      | not null              |
 * index on `item_name`
