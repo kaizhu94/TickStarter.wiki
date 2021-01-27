@@ -32,7 +32,7 @@
 | `launch_date`    | datetime  |                       |
 | `published`      | boolean   | not null                       |
 | `founder_id`     | integer   | not null, indexed, foreign key |
-| `catagory_id`    | integer   | not null, indexed, foreign key |
+| `category_id`    | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `project_name, unique: true`
